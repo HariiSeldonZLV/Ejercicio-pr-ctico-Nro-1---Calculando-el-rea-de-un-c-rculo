@@ -1,0 +1,37 @@
+/* Fuente moderna desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+body {
+  --bs-body-bg: #000000;
+  --bs-body-color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+#resultado {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #111111; /* gris muy oscuro */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+  font-size: 1.2rem;
+}
+
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 15px 0;
+  border-top: 1px solid #333;
+  color: #bbbbbb;
+  font-size: 0.9rem;
+}
+
+footer strong {
+  color: #ffffff;
+}
